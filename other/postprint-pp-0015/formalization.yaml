@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Papers.postprint_pp_0015"
+  description: "Lean formalization candidate for Postprint PP-0015 v1.0."
+  authors:
+    - "Sven Hardy Benson"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Three disjoint blocks of five consecutive integers: the least endpoint"
+    authors:
+      - "Sven Hardy Benson"
+    id: "postprint-pp-0015"
+    type: "other"
+    relationship: "formalizes"
+    source_category: "other"
+    license: "MIT"
+    license_url: "https://github.com/Svyable/postprint/blob/df78849fb9b7f605940bbf983a0ad7718ee27b60/LICENSE"
+    author_endorsement: "not-contacted"
+    year: 2026
+    language: "en"
+    url: "https://github.com/Svyable/postprint/tree/df78849fb9b7f605940bbf983a0ad7718ee27b60/docs/papers/three-five-blocks"
+    note: "Postprint PP-0015, v1.0, 2026-12-08; AI-assisted preprint."
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "GPT-6.2"
