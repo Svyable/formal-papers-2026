@@ -8,7 +8,7 @@
 - **Source:** [Postprint PP-0015 v1.0](https://github.com/Svyable/postprint/tree/df78849fb9b7f605940bbf983a0ad7718ee27b60/docs/papers/three-five-blocks), immutable commit `df78849fb9b7f605940bbf983a0ad7718ee27b60`.
 - **Source license:** [MIT](https://github.com/Svyable/postprint/blob/df78849fb9b7f605940bbf983a0ad7718ee27b60/LICENSE), copyright 2026 Sven Benson. Formalization package: Apache-2.0.
 - **AI assistance:** ChatGPT contributed to discovery, arithmetic, exposition and the Lean candidate.
-- **Registry lead:** [PALOMAR-2026-12-08-000043 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-12-08-000043&version=1), supplied by the project maintainer. The public entry and data JSON could not be retrieved in this session. Its statement, source commit, proof and review must be matched before this is described as certification of PP-0015.
+- **Registry status:** No Palomar entry for PP-0015 has been established. PALOMAR-2026-12-08-000043 v1 concerns Erdős #514 at commit `55cbc7cb26a75048238ae11ff586861eb81ea085`, not this paper. It is not certification of this package.
 
 ## Main Results
 
