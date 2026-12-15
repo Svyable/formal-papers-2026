@@ -47,199 +47,199 @@ private def row (a : ℕ) : Prop :=
 
 private theorem row_0 : row 0 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_1 : row 1 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_2 : row 2 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_3 : row 3 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_4 : row 4 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_5 : row 5 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_6 : row 6 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_7 : row 7 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_8 : row 8 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_9 : row 9 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_10 : row 10 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_11 : row 11 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_12 : row 12 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_13 : row 13 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_14 : row 14 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_15 : row 15 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_16 : row 16 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_17 : row 17 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_18 : row 18 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_19 : row 19 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_20 : row 20 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_21 : row 21 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_22 : row 22 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_23 : row 23 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_24 : row 24 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_25 : row 25 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_26 : row 26 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_27 : row 27 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_28 : row 28 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_29 : row 29 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_30 : row 30 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_31 : row 31 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_32 : row 32 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_33 : row 33 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_34 : row 34 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_35 : row 35 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_36 : row 36 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_37 : row 37 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_38 : row 38 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_39 : row 39 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_40 : row 40 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_41 : row 41 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_42 : row 42 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_43 : row 43 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_44 : row 44 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_45 : row 45 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_46 : row 46 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_47 : row 47 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem row_48 : row 48 := by
   unfold row
-  decide
+  decide +kernel
 
 private theorem finite_classification (a : Fin 49) : row a.val := by
   fin_cases a
