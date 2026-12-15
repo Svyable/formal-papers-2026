@@ -1,0 +1,55 @@
+name: Postprint PP-0015 preflight
+on:
+  push:
+    paths:
+      - 'other/postprint-pp-0015/**'
+      - '.github/workflows/postprint-pp-0015.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: other/postprint-pp-0015
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Fetch locked dependencies
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          lean --version
+          lake exe cache get
+          test "$(git -C .lake/packages/PaperLib rev-parse HEAD)" = 73c76b4ba5589d4214cc55baeacc7d3984d29c86
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+          git diff --exit-code -- lake-manifest.json
+      - name: Build and run all package preflight gates
+        run: |
+          set -euo pipefail
+          lake build --no-ansi -q
+          FP_DIR=.lake/packages/PaperLib
+          python3 "$FP_DIR/scripts/fix_lean_lint.py" --check Papers/postprint_pp_0015
+          lake exe runLinter --no-build Papers.postprint_pp_0015
+          lake exe module-system Papers.postprint_pp_0015
+          lake exe axioms --root Papers
+          python3 "$FP_DIR/scripts/check_source_options.py" Papers/postprint_pp_0015
+          python3 "$FP_DIR/scripts/formalization_yaml.py" validate formalization.yaml
+      - name: Audit all five public results
+        run: |
+          set -euo pipefail
+          python3 audit_exports.py | tee verification.log
+          sha256sum Papers/postprint_pp_0015/Main.lean
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: postprint-pp-0015-preflight
+          path: |
+            other/postprint-pp-0015/verification.log
+            other/postprint-pp-0015/lake-manifest.json
