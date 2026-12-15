@@ -12,7 +12,8 @@ import Mathlib.Tactic
 # Three disjoint blocks of five consecutive integers: the least endpoint
 
 Source: Sven Hardy Benson, Postprint PP-0015 v1.0 (2026-12-08), MIT license.
-https://github.com/Svyable/postprint/tree/df78849fb9b7f605940bbf983a0ad7718ee27b60/docs/papers/three-five-blocks
+Pinned source tree: `Svyable/postprint` at commit
+`df78849fb9b7f605940bbf983a0ad7718ee27b60`, path `docs/papers/three-five-blocks`.
 
 The finite classification uses ordinary kernel reduction. No conjecture or
 additional axioms are assumed.
